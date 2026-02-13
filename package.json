@@ -1,0 +1,26 @@
+{
+  "name": "lilchillwave-verification-bot",
+  "version": "1.0.0",
+  "description": "Discord.js v14 bot with a role verification workflow.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node --env-file=.env src/index.js",
+    "dev": "node --watch --env-file=.env src/index.js",
+    "check": "node --check src/index.js"
+  },
+  "keywords": [
+    "discord",
+    "discordjs",
+    "verification",
+    "bot"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.17.3"
+  }
+}
